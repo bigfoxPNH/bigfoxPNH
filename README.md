@@ -9,7 +9,7 @@ approach:   "Turn complex workflows into deterministic, maintainable software."
 
 ### System Architecture Focus
 
-Thiết kế và triển khai phần mềm theo chiều dọc — kết nối trực tiếp từ giao diện vận hành (Web & Mobile), tầng tự động hóa nghiệp vụ đến lõi xử lý dữ liệu và thị giác máy tính.
+End-to-end software delivery — connecting operational web & mobile interfaces, workflow automation, and applied AI processing cores.
 
 ```mermaid
 flowchart LR
